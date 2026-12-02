@@ -2,7 +2,7 @@
 
 ## Our standards
 
-Sendmux spaces should be practical, respectful, and focused on improving the software and documentation.
+Qubrics spaces should be practical, respectful, and focused on improving the software and documentation.
 
 Expected behaviour:
 
@@ -21,7 +21,7 @@ Unacceptable behaviour:
 
 ## Reporting
 
-Report conduct concerns to [contact@sendmux.ai](mailto:contact@sendmux.ai). Include links, screenshots, and context where useful, but do not include secrets or private customer data.
+Report conduct concerns to [contact@qubrics.com](mailto:contact@qubrics.com). Include links, screenshots, and context where useful, but do not include secrets or private customer data.
 
 ## Enforcement
 

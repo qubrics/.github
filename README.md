@@ -1,14 +1,12 @@
-Here's the thing: email wasn't built for AI agents. It was built for humans clicking send. So we built Sendmux.
+# Qubrics
 
-Sendmux is an email API that lets AI agents send, receive, and route email from a single platform. One platform. Your providers. Your mailboxes. No glue code.
+**Marketing APIs for AI.** Marketing APIs that help AI find you customers.
 
-Connect Gmail, Outlook, SendGrid, Mailgun, Resend, Amazon SES, or any SMTP-compatible provider. We handle routing, failover, and monitoring. Weighted distribution shifts traffic automatically when a provider struggles. Quotas at four levels keep you inside rate limits without thinking about it.
+We're building a gateway for the marketing APIs your agent needs, with one API key, one prepaid wallet and the same developer tools across categories.
 
-When email arrives, most platforms hand your agent a raw HTML blob. Parsing that burns thousands of LLM tokens. Sendmux converts incoming email into clean structured JSON. Your agent reads it like any other API response. Up to 80% fewer tokens consumed per message.
+For email (live), give your agent a [mailbox at myagent.mx](https://myagent.mx). With connected email accounts (live), you can send through your team's Gmail, Outlook or SMTP providers.
 
-50M+ emails sent. 100+ teams building with us. Start free.
-
-**Website:** [sendmux.ai](https://sendmux.ai) 
-**Docs:** [sendmux.ai/docs](https://sendmux.ai/docs)
-**App:** [app.sendmux.ai](https://app.sendmux.ai) 
-**Support:** contact@sendmux.ai
+- [Qubrics website](https://qubrics.com)
+- [Documentation](https://qubrics.com/docs)
+- [Dashboard](https://app.qubrics.com)
+- [Contact support](mailto:contact@qubrics.com)
