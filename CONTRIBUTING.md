@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for taking the time to improve Sendmux projects.
+Thanks for taking the time to improve Qubrics projects.
 
 ## Before you start
 

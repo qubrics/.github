@@ -1,14 +1,14 @@
-# Qubrics
+# <img src="./qubrics-emblem.png" alt="Qubrics logo" width="40" height="40"> Qubrics
 
-Qubrics is an email API for AI agents and developers. Create programmable inboxes, send and receive email, parse inbound messages into structured JSON, route across providers, and automate email workflows.
+**Marketing APIs for AI.** Marketing APIs that help AI find you customers.
 
-**[Get a free email inbox API for AI agents](https://myagent.mx).**
+We're building one gateway for the marketing APIs your agent needs, with one API key, one prepaid wallet and one set of developer tools. Today you can give your agent a mailbox and send mail through accounts your team already uses.
 
 ## Start here
 
 | Need | Link |
 | --- | --- |
-| Get a free email inbox API for AI agents | [myagent.mx](https://myagent.mx) |
+| Give your agent a free mailbox | [myagent.mx](https://myagent.mx) |
 | Learn about Qubrics | [qubrics.com](https://qubrics.com) |
 | Use the product | [app.qubrics.com](https://app.qubrics.com) |
 | Read the docs | [qubrics.com/docs](https://qubrics.com/docs) |
@@ -47,17 +47,13 @@ The SDK monorepo also contains focused packages for sending, mailbox, and manage
 | Agent2Agent (A2A) Protocol 1.0 | A hosted OAuth-protected HTTP+JSON agent for mailbox, management, and sending operations | [A2A docs](https://qubrics.com/docs/ai-integrations/a2a) and [Agent Card](https://a2a.qubrics.com/.well-known/agent-card.json) |
 | Agent skills | Installable Qubrics workflows for coding agents | [Qubrics skills](https://github.com/qubrics/skills) |
 
-## Why Qubrics
+## How Qubrics works
 
-Email platforms were built for people clicking send, not agents and product workflows that need to send, receive, route, and react to email from code.
+**Gateway.** With data and enrichment (next), your agent will be able to ask for a result like a valid email address. Qubrics will route that request to a partner, with one request format per job.
 
-Qubrics covers outbound delivery, programmable inboxes, provider routing, delivery monitoring, and workflow automation in the same workspace.
+**Hosted.** We run services your agent can use directly. Email (live) includes managed sending and agent mailboxes that keep replies in threads and can notify your app when new messages arrive.
 
-- **Send and receive email.** Send through API or SMTP, receive into programmable mailboxes, and manage product email workflows from the same workspace.
-- **Bring your providers.** Connect Gmail, Outlook, SendGrid, Mailgun, Resend, Amazon SES, or any SMTP-compatible provider. Qubrics handles routing, failover, monitoring, and quota guardrails.
-- **Parse inbound email for agents.** Incoming email becomes structured JSON, including the subject, body, attachments, headers, and metadata.
-- **Monitor delivery.** Delivery logs, bounces, complaints, webhooks, and provider health monitoring show what happened and help teams respond quickly.
-- **Weekly reconnect digest.** Active team owners and admins who can manage accounts can receive an email and bell digest of accounts that still need reconnecting. Each team gets at most one digest a week. Reconnected or deleted accounts are excluded before delivery. Notices link to Accounts. The **Accounts needing reconnection** item in notification settings has its own Email and In-app controls.
+**Connectors.** Connect your own accounts once and share them with your team. With email accounts (live), you can send through Gmail, Outlook or your own SMTP provider. Qubrics handles routing and failover.
 
 ## Contributing
 

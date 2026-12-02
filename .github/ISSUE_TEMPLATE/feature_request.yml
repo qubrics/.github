@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an improvement for a Sendmux product, SDK, CLI, MCP server, or docs surface.
+description: Suggest an improvement to a Qubrics product, SDK, CLI, MCP server, or documentation.
 title: "[Feature]: "
 body:
   - type: markdown
@@ -33,7 +33,7 @@ body:
     id: proposal
     attributes:
       label: Proposed behaviour
-      description: What should Sendmux add or change?
+      description: What should Qubrics add or change?
     validations:
       required: true
   - type: textarea
