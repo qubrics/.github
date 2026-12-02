@@ -2,13 +2,20 @@
 
 **Marketing APIs for AI.** Marketing APIs that help AI find you customers.
 
-We're building one gateway for the marketing APIs your agent needs, with one API key, one prepaid wallet and one set of developer tools. Today you can give your agent a mailbox and send mail through accounts your team already uses.
+We're building a gateway for the marketing APIs your agent needs.
+You'll use one API key, one prepaid wallet and the same SDKs, CLI and MCP tools for every category.
+
+- **Gateway.** We'll route tasks such as finding company details or validating an email address through partner APIs at the partner's list price. Both are part of data and enrichment (next).
+- **Hosted.** We run these services ourselves, starting with agent mailboxes.
+- **Connectors.** Connect your accounts once and share them with your team. We're starting with email accounts (live) for sending through Gmail, Outlook and SMTP.
+
+Email is live today; more categories ship on the roadmap.
 
 ## Start here
 
 | Need | Link |
 | --- | --- |
-| Give your agent a free mailbox | [myagent.mx](https://myagent.mx) |
+| Give your agent a mailbox | [myagent.mx](https://myagent.mx) |
 | Learn about Qubrics | [qubrics.com](https://qubrics.com) |
 | Use the product | [app.qubrics.com](https://app.qubrics.com) |
 | Read the docs | [qubrics.com/docs](https://qubrics.com/docs) |
@@ -32,13 +39,6 @@ We're building one gateway for the marketing APIs your agent needs, with one API
 
 The SDK monorepo also contains focused packages for sending, mailbox, and management workflows.
 
-## AI framework integrations
-
-| Framework | Integration | Install |
-| --- | --- | --- |
-| Vercel AI SDK | [`@qubrics/ai-sdk`](https://www.npmjs.com/package/@qubrics/ai-sdk) provides tools for agent inboxes and sending | `npm install @qubrics/ai-sdk ai zod` |
-| LangChain | [`langchain-qubrics`](https://pypi.org/project/langchain-qubrics/) provides a Qubrics toolkit for agent inboxes and sending | `pip install langchain-qubrics` |
-
 ## Agent protocols and tools
 
 | Surface | What it provides | Link |
@@ -47,13 +47,12 @@ The SDK monorepo also contains focused packages for sending, mailbox, and manage
 | Agent2Agent (A2A) Protocol 1.0 | A hosted OAuth-protected HTTP+JSON agent for mailbox, management, and sending operations | [A2A docs](https://qubrics.com/docs/ai-integrations/a2a) and [Agent Card](https://a2a.qubrics.com/.well-known/agent-card.json) |
 | Agent skills | Installable Qubrics workflows for coding agents | [Qubrics skills](https://github.com/qubrics/skills) |
 
-## How Qubrics works
+## AI framework integrations
 
-**Gateway.** With data and enrichment (next), your agent will be able to ask for a result like a valid email address. Qubrics will route that request to a partner, with one request format per job.
-
-**Hosted.** We run services your agent can use directly. Email (live) includes managed sending and agent mailboxes that keep replies in threads and can notify your app when new messages arrive.
-
-**Connectors.** Connect your own accounts once and share them with your team. With email accounts (live), you can send through Gmail, Outlook or your own SMTP provider. Qubrics handles routing and failover.
+| Framework | Integration | Install |
+| --- | --- | --- |
+| Vercel AI SDK | [`@qubrics/ai-sdk`](https://www.npmjs.com/package/@qubrics/ai-sdk) provides tools for agent inboxes and sending | `npm install @qubrics/ai-sdk ai zod` |
+| LangChain | [`langchain-qubrics`](https://pypi.org/project/langchain-qubrics/) provides a Qubrics toolkit for agent inboxes and sending | `pip install langchain-qubrics` |
 
 ## Contributing
 
