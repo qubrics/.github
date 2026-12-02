@@ -5,7 +5,7 @@
 We're building a gateway for the marketing APIs your agent needs.
 You'll use one API key, one prepaid wallet and the same SDKs, CLI and MCP tools for every category.
 
-- **Gateway.** We'll route tasks such as finding company details or validating an email address through partner APIs at the partner's list price. Both are part of data and enrichment (next).
+- **Gateway (next).** We'll route tasks such as finding company details or validating an email address through partner APIs at the partner's list price.
 - **Hosted.** We run these services ourselves, starting with agent mailboxes.
 - **Connectors.** Connect your accounts once and share them with your team. We're starting with email accounts (live) for sending through Gmail, Outlook and SMTP.
 
