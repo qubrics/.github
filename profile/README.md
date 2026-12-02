@@ -1,4 +1,8 @@
-# <img src="./qubrics-emblem.png" alt="Qubrics logo" width="40" height="40"> Qubrics
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./qubrics-logo-horizontal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./qubrics-logo-horizontal-light.svg">
+  <img src="./qubrics-logo-horizontal-light.svg" alt="Qubrics" width="200">
+</picture>
 
 **Marketing APIs for AI.** Marketing APIs that help AI find you customers.
 
